@@ -1,12 +1,27 @@
-# React + Vite
+# 🏛️ Virtual Museum Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An immersive **3D Virtual Museum** experience built with **React, TailwindCSS, and Three.js**.  
+The museum features multiple halls (Hall A & Hall B), exhibits, and orbit controls for user interaction — all enhanced with HDR lighting for a realistic environment.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+- 🌌 **HDR Background Environment** for realistic lighting.
+- 🏛️ **Two Virtual Halls** (Hall A & Hall B) with unique exhibits.
+- 🎨 **3D Exhibits** rendered with Three.js.
+- 🖱️ **OrbitControls** for free camera movement and zoom.
+- 🎭 **Interactive UI** styled with TailwindCSS.
+- ⚡ Optimized for web performance & responsiveness.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- **Framework:** React.js  
+- **Styling:** TailwindCSS  
+- **3D Graphics:** Three.js  
+- **Camera Controls:** OrbitControls  
+- **Lighting:** HDR Environment Maps  
+
+---
+
+## 📂 Project Structure
