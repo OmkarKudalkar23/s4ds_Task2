@@ -21,7 +21,7 @@ function About() {
       {[
         { title: "Hall A", desc: "Ancient Sculptures & Icons", img: "https://d2rdhxfof4qmbb.cloudfront.net/wp-content/uploads/2024/03/albert-hall-museum-jaipurcorridor.jpg", link: "/hall-a" },
         { title: "Hall B", desc: "Vintage Paintings & Murals", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfuWPhWNpsuqA1d1iIGHWuNbHMNKY3tjNDOIF7D6BiUNWtvpT17ezM0thy1Yq10Z2YD_E&usqp=CAU", link: "/hall-b" },
-        { title: "Exhibits", desc: "Rare Historic Artifacts", img: "/exhibits.jpg", link: "/exhibits" }
+        { title: "Exhibits", desc: "Rare Historic Artifacts", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5RVbptBoiEuXkGbT4GLOru4TSQHN1k_XL7w&s", link: "/exhibits" }
       ].map((hall, index) => (
         <NavLink
           key={index}
